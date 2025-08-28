@@ -1,19 +1,3 @@
-// import { Button } from "@/components/ui/button"
-
-// export default function Home() {
-//   return (
-    
-
-//       <div className="flex flex-col pt-16">
-//         <section>
-          
-//         </section>
-//       </div>
-    
-//   );
-// }
-
-
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
